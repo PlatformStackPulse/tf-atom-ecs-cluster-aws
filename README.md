@@ -22,7 +22,7 @@ Terraform atom that provisions a single AWS ECS cluster with CloudWatch Containe
 
 ```hcl
 module "ecs_cluster" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-ecs-cluster-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-ecs-cluster-aws.git?ref=v1.2.0"
 
   namespace = "eg"
   stage     = "test"
